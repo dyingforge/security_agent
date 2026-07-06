@@ -13,9 +13,13 @@ dependencies = [
     "chromadb>=0.4.0",
     "nomic>=2.0.0",
     "openai>=1.0.0",
+    "google-genai>=1.0.0",
     "diskcache>=5.0.0",
     "pytest>=7.0.0",
     "python-dotenv>=1.0.0",
+    "fastapi>=0.135.1",
+    "uvicorn>=0.41.0",
+    "python-multipart>=0.0.22",
 ]
 
 [tool.pytest.ini_options]
